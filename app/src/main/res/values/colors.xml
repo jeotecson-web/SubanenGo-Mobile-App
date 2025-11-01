@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="login_color">#7FB387</color>
+    <color name="sign_up_color">#C6E0CA</color>
+    <color name="login_button_color">#741212</color>
+    <color name="maroon">#741212</color>
+
+</resources>
